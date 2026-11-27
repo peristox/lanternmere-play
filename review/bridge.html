@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><script>
+(async()=>{const files=[];for(const i of [1,2,3]){const r=await fetch('review_'+i+'.jpg?x='+Date.now());const b=await r.blob();files.push(new File([b],'lanternmere_review_'+i+'.jpg',{type:'image/jpeg'}));}
+parent.postMessage({lmFiles:files},'*');})();
+</script>
