@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1795829882|2491934';
+const CACHE_VERSION = '1795830021|2615262';
 /** @type {string} */
 const CACHE_PREFIX = 'Lanternmere-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
